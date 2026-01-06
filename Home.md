@@ -16,12 +16,3 @@
 * Set : 
 > * ordre = aléatoire => ne pas se fier à l’ordre initial
 > * pas de doublons si redéfinie la méthode hashcode() et equals()) pour permettre au HashSet d'identifier les doublons au niveau de l'égalité des attributs.
-
-## Raccourcis IntelliJ
-Nettoyer les imports : ctrl + maj + O
-Reformat code : ctrl + alt + L
-Reformat file : ctrl + alt + maj + L
-Delete line : ctrl + L
-Settings IntelliJ : ctrl + alt + S
-Renommage des variables : (fn) + maj + F6
-

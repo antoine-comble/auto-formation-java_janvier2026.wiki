@@ -5,13 +5,6 @@
 * **implements** : 1 classe peut implémenter plusieurs interfaces
 * 1 interface peut hériter de plusieurs interfaces
 
-## Commandes Git
-* git add .
-* git commit -m "init"
-* git clone url
-* git checkout -b branchName
-* git push
-
 ## Java Record : 
 * A utiliser pour des objets en lecture seule (une fois le record instancié, on ne peut plus le modifier)
 * A utiliser au maximum (le + possible)

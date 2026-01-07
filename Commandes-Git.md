@@ -32,3 +32,9 @@ Référencer un dépôt distant et synchroniser l'historique de versions
 * Fusionner la branche du dépôt dans la branche locale courante : `$ git merge [nom-de-depot]/[nom-de-branche]`
 * Envoyer tous les commits de la branche locale vers GitHub : `$ git push [alias] [nom-de-branche]`
 * Récupérer tout l'historique du dépôt nommé et incorpore les modifications : `$ git pull`
+
+## Gestion des tags
+Un tag est un marqueur dans l’historique des commits d’un dépôt, utilisé pour signaler un point précis, comme une version spécifique ou un jalon important du projet. Les tags permettent de versionner le code (par exemple, v1.0, v2.1), facilitant ainsi le suivi des évolutions et le retour à des versions antérieures. Ils servent également de points de référence pour identifier le code associé à des versions particulières lors de la publication de nouvelles fonctionnalités ou corrections.
+
+* Créer un tag avec un message décrivant le tag : `git tag -a v1.0 -m "[message descriptif]"`
+* Pousse le tag vers le dépôt distant : `git push origin –tags`

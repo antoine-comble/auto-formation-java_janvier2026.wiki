@@ -23,6 +23,7 @@ Nommer une série de commits et combiner les résultats de travaux terminés
 * Combiner dans la branche courante l'historique de la branche spécifiée : `$ git merge [nom-de-branche]`
 * Supprimer la branche spécifiée : $ `git branch -d [nom-de-branche]`
 * Créer une nouvelle branche et basculer directement dessus : `git switch -c [nom-de-branche]` 
+* Basculer sur la branche déjà existante spécifiée : `git switch [nom-de-branche]` 
 
 ## Synchroniser les changements
 Référencer un dépôt distant et synchroniser l'historique de versions

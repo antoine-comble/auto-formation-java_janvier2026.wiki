@@ -39,11 +39,11 @@ Un tag est un marqueur dans l’historique des commits d’un dépôt, utilisé 
 * Créer un tag avec un message décrivant le tag : `git tag -a [nom-du-tag] -m "[message descriptif]"`
 * Pousse le tag vers le dépôt distant : `git push origin –tags`
 
-## ENREGISTRER DES FRAGMENTS
+## Enregistrer des fragments
 Mettre en suspens des modifications non finies pour y revenir plus tard
 
-* Enregistrer de manière temporaire tous les fichiers sous suivi de version qui ont été modifiés ("remiser son travail") : `$ git stash`
+* Enregistrer de manière temporaire tous les fichiers sous suivi de version qui ont été modifiés : `$ git stash`
 * Lister toutes les remises : `$ git stash list`
-* Applique une remise et la supprime immédiatement : `$ git stash pop`
-* Supprime la remise la plus récente : `$ git stash drop`
+* Appliquer une remise et la supprime immédiatement : `$ git stash pop`
+* Supprimer la remise la plus récente : `$ git stash drop`
 

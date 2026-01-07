@@ -22,3 +22,11 @@ Nommer une série de commits et combiner les résultats de travaux terminés
 * Basculer sur la branche spécifiée et met à jour le répertoire de travail : `$ git checkout [nom-de-branche]`
 * Combiner dans la branche courante l'historique de la branche spécifiée : `$ git merge [nom-de-branche]`
 * Supprimer la branche spécifiée : $ `git branch -d [nom-de-branche]`
+
+## Synchroniser les changements
+Référencer un dépôt distant et synchroniser l'historique de versions
+
+* Récupérer tout l'historique du dépôt nommé : `$ git fetch [nom-de-depot]`
+* Fusionner la branche du dépôt dans la branche locale courante : `$ git merge [nom-de-depot]/[branche]`
+* Envoyer tous les commits de la branche locale vers GitHub : `$ git push [alias] [branche]`
+* Récupérer tout l'historique du dépôt nommé et incorpore les modifications : `$ git pull`

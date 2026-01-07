@@ -46,4 +46,5 @@ Mettre en suspens des modifications non finies pour y revenir plus tard
 * Lister toutes les remises : `$ git stash list`
 * Appliquer une remise et la supprime immédiatement : `$ git stash pop`
 * Supprimer la remise la plus récente : `$ git stash drop`
-
+* Appliquer une remise, sans la supprimer : `git stash apply`
+* Supprimer toutes les remises : `git stash clear`

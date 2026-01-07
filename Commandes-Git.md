@@ -29,6 +29,6 @@ Nommer une série de commits et combiner les résultats de travaux terminés
 Référencer un dépôt distant et synchroniser l'historique de versions
 
 * Récupérer tout l'historique du dépôt nommé : `$ git fetch [nom-de-depot]`
-* Fusionner la branche du dépôt dans la branche locale courante : `$ git merge [nom-de-depot]/[branche]`
-* Envoyer tous les commits de la branche locale vers GitHub : `$ git push [alias] [branche]`
+* Fusionner la branche du dépôt dans la branche locale courante : `$ git merge [nom-de-depot]/[nom-de-branche]`
+* Envoyer tous les commits de la branche locale vers GitHub : `$ git push [alias] [nom-de-branche]`
 * Récupérer tout l'historique du dépôt nommé et incorpore les modifications : `$ git pull`
